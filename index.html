@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #0f172a, #1e293b, #2563eb);
+    }
+
+    .hero {
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      margin-bottom: 10px;
+      color: #60a5fa;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #cbd5e1;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.5rem;
+      color: #60a5fa;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      transition: 0.3s;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px);
+      background: #334155;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #1e293b;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .project-card:hover {
+      transform: scale(1.03);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .project-content {
+      padding: 20px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin-bottom: 15px;
+      color: #cbd5e1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+    }
+
+    @media(max-width: 768px) {
+      .hero h1 {
+        font-size: 2.7rem;
+      }
+
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero">
+      <h1>Hi, I'm Abdullah Rizwan</h1>
+      <p>Video Editor | Graphic Designer | Shopify Developer | SEO & Marketing Manager</p>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </header>
+
+  <section>
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dGh0dHx8fExciIiIiIiIiIiL/2wBDAQYFBQYGBwwICA0QDQ0NDR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dIiL/wAARCAD0ASwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/9oACAEBAAA/APf6KKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//Z" alt="Abdullah Rizwan">
+      </div>
+      <div>
+        <h3 style="font-size:2rem; margin-bottom:15px;">Professional Freelancer & Digital Creator</h3>
+        <p>
+          I am Abdullah Rizwan, a dedicated digital freelancer with expertise in Shopify development, SEO optimization, graphic design, video editing, and marketing management. I specialize in creating modern, responsive, and conversion-focused digital experiences that help businesses grow their online presence. With a strong passion for creativity and technology, I focus on delivering high-quality solutions tailored to each client’s needs. My goal is to build professional brands, improve visibility, and provide results-driven services that help businesses succeed in the digital world.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+      <div class="skill-card">
+        <h3>HTML & CSS</h3>
+        <p>Responsive and modern website design.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Shopify Development</h3>
+        <p>Professional Shopify store creation.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>SEO Optimization</h3>
+        <p>Improve Google rankings and traffic.</p>
+      </div>
+
+      <div class="skill-card">
+        <h3>Graphic Design & Video Editing</h3>
+        <p>Creative and attractive visuals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1200&auto=format&fit=crop" alt="Project">
+        <div class="project-content">
+          <h3>Ecommerce Store</h3>
+          <p>Modern Shopify ecommerce website with premium UI.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" alt="Project">
+        <div class="project-content">
+          <h3>SEO Campaign</h3>
+          <p>Website SEO optimization for better Google ranking.</p>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Project">
+        <div class="project-content">
+          <h3>Business Website</h3>
+          <p>Responsive portfolio and company websites.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact">
+      <p>Email: abdullahriwzan9@gmail.com</p>
+      <p>Phone: 03046233891</p>
+      <p>Available for freelance projects, ecommerce stores, SEO services, branding, and collaborations.</p>
+      <p><a href="https://www.fiverr.com/s/0b4b1ek" target="_blank" style="color:#60a5fa; text-decoration:none;">Visit My Fiverr Profile</a></p>
+      <p><a href="https://www.facebook.com/profile.php?id=61586631341716" target="_blank" style="color:#60a5fa; text-decoration:none;">Follow My Facebook Page</a></p>
+      <a href="https://wa.me/923046233891" class="btn">WhatsApp Me</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Abdullah Rizwan | Professional Portfolio</p>
+  </footer>
+
+</body>
+</html>
